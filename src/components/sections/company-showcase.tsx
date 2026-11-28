@@ -12,7 +12,7 @@ export function CompanyShowcase() {
         Built with
       </p>
       <LinkGrid
-        className="grid-cols-2 md:grid-cols-3"
+        className="grid-cols-2 md:grid-cols-5 [&>a:last-child]:col-span-2 md:[&>a:last-child]:col-span-1"
         items={companyShowcase.companyLogos.map((logo) => ({
           id: logo.id,
           href: logo.href,

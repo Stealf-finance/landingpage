@@ -13,7 +13,6 @@ export const metadata: Metadata = {
     "stealth wallet",
     "encrypted balance",
     "Turnkey",
-    "Arcium",
     "self-custody",
     "stablecoin",
     "EUR card",

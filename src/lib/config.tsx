@@ -111,7 +111,7 @@ export const siteConfig = {
         tag: "Privacy layer",
         image: "/screens/v2/4-wallet-prive.png",
         description:
-          "Built on Umbra and Arcium. Once you move funds to private, the amount you hold there is encrypted on-chain.",
+          "Built on Umbra. Once you move funds to private, the amount you hold there is encrypted on-chain.",
         points: [
           "Shield USDC or SOL in a tap",
           "Amounts encrypted on-chain",
@@ -230,21 +230,6 @@ export const siteConfig = {
   },
   companyShowcase: {
     companyLogos: [
-      {
-        id: 1,
-        name: "Arcium",
-        role: "encrypted compute (MPC)",
-        href: "https://www.arcium.com",
-        logo: (
-          <Image
-            src="/icons-protocols/arcium.svg"
-            alt="Arcium"
-            width={140}
-            height={32}
-            className="h-7 w-auto object-contain brightness-0 invert opacity-85"
-          />
-        ),
-      },
       {
         id: 2,
         name: "Umbra",
