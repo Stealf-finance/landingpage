@@ -99,8 +99,9 @@ export const siteConfig = {
         tag: "Everyday layer",
         image: "/screens/v2/1-accueil.png",
         description:
-          "A regular Solana wallet secured by Turnkey. Receive from anyone, buy by card, swap and send like you always do.",
+          "A self-custodial Solana wallet: you hold the keys, secured by Turnkey, and Stealf never touches your funds. Receive from anyone, buy by card, swap and send.",
         points: [
+          "Self-custodial, your keys stay yours",
           "Buy SOL or USDC with your card",
           "Swap at the best route with Jupiter",
           "Send and receive with any Solana wallet",
