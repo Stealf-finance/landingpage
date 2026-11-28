@@ -1,3 +1,4 @@
+import { Reveal } from "@/components/reveal";
 import { Phone } from "@/components/phone";
 import { siteConfig } from "@/lib/config";
 
@@ -22,9 +23,10 @@ export function PrivateSection() {
             </p>
           </div>
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
-            {items.map(({ title, description, icon: Icon }) => (
-              <div
+            {items.map(({ title, description, icon: Icon }, i) => (
+              <Reveal
                 key={title}
+                delay={i * 0.08}
                 className="flex flex-col gap-2 rounded-2xl border border-border bg-accent/40 p-5"
               >
                 <Icon className="size-5 text-foreground/80" strokeWidth={1.6} />
@@ -32,7 +34,7 @@ export function PrivateSection() {
                 <p className="text-sm text-muted-foreground leading-relaxed">
                   {description}
                 </p>
-              </div>
+              </Reveal>
             ))}
           </div>
         </div>

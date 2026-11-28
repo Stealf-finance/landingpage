@@ -1,3 +1,4 @@
+import { Reveal } from "@/components/reveal";
 import { Phone } from "@/components/phone";
 import { SectionHeader } from "@/components/section-header";
 import { siteConfig } from "@/lib/config";
@@ -26,7 +27,7 @@ export function HowSection() {
             key={layer.name}
             className={`flex flex-col overflow-hidden ${i === 0 ? "md:border-r" : "border-t md:border-t-0"}`}
           >
-            <div className="flex flex-col gap-4 p-8 md:p-10">
+            <Reveal delay={i * 0.1} className="flex flex-col gap-4 p-8 md:p-10">
               <span className="w-fit rounded-full border border-border px-2.5 py-1 font-mono text-[11px] uppercase tracking-wider text-muted-foreground">
                 {layer.tag}
               </span>
@@ -44,7 +45,7 @@ export function HowSection() {
                   </li>
                 ))}
               </ul>
-            </div>
+            </Reveal>
             <div
               className="flex justify-center px-10 h-[380px] md:h-[440px]"
               style={{

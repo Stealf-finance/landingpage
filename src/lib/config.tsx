@@ -208,6 +208,21 @@ export const siteConfig = {
       },
     ],
   },
+  compareSection: {
+    eyebrow: "Why Stealf",
+    title: "The best of both, in one app",
+    description:
+      "Self-custody like a wallet, discretion like an exchange, and the everyday features of a fintech app.",
+    columns: ["Regular wallet", "Exchange app", "Stealf"],
+    rows: [
+      { label: "You hold your keys", values: ["yes", "no", "yes"] },
+      { label: "Balance not readable on explorers", values: ["no", "yes", "yes"] },
+      { label: "Buy crypto by card", values: ["some", "yes", "yes"] },
+      { label: "Staking yield", values: ["some", "yes", "yes"] },
+      { label: "Gift cards and eSIMs", values: ["no", "some", "yes"] },
+      { label: "Spend from a private balance", values: ["no", "no", "yes"] },
+    ] as { label: string; values: ("yes" | "no" | "some")[] }[],
+  },
   downloadSection: {
     title: "Get Stealf",
     description:

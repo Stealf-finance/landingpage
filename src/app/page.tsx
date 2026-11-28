@@ -1,4 +1,6 @@
+import { ChainSection } from "@/components/sections/chain-section";
 import { CompanyShowcase } from "@/components/sections/company-showcase";
+import { CompareSection } from "@/components/sections/compare-section";
 import { DownloadSection } from "@/components/sections/download-section";
 import { FAQSection } from "@/components/sections/faq-section";
 import { FeaturesSection } from "@/components/sections/features-section";
@@ -13,8 +15,10 @@ export default function Home() {
       <HeroSection />
       <CompanyShowcase />
       <HowSection />
+      <ChainSection />
       <PrivateSection />
       <FeaturesSection />
+      <CompareSection />
       <FAQSection />
       <DownloadSection />
       <FooterSection />

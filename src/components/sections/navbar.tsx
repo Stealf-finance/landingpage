@@ -11,7 +11,7 @@ import { usePathname } from "next/navigation";
 import { useEffect, useState } from "react";
 
 const INITIAL_WIDTH = "70rem";
-const MAX_WIDTH = "800px";
+const MAX_WIDTH = "960px";
 
 // Animation variants
 const overlayVariants = {
@@ -133,6 +133,12 @@ export function Navbar() {
                 )}
               >
                 Tokenomics
+              </Link>
+              <Link
+                href="/#download"
+                className="hidden md:flex h-9 items-center rounded-full bg-foreground px-4 text-sm font-medium tracking-tight text-background transition-opacity hover:opacity-85"
+              >
+                Download
               </Link>
               <button
                 className="md:hidden border border-border size-8 rounded-md cursor-pointer flex items-center justify-center"

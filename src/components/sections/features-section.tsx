@@ -1,3 +1,4 @@
+import { Reveal } from "@/components/reveal";
 import { SectionHeader } from "@/components/section-header";
 import { siteConfig } from "@/lib/config";
 import { cn } from "@/lib/utils";
@@ -21,8 +22,9 @@ export function FeaturesSection() {
 
       <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4">
         {items.map(({ title, description, icon: Icon }, i) => (
-          <div
+          <Reveal
             key={title}
+            delay={(i % 4) * 0.06}
             className={cn(
               "flex flex-col gap-3 p-8 border-border",
               i > 0 && "border-t",
@@ -38,7 +40,7 @@ export function FeaturesSection() {
             <p className="text-sm text-muted-foreground leading-relaxed">
               {description}
             </p>
-          </div>
+          </Reveal>
         ))}
       </div>
     </section>
