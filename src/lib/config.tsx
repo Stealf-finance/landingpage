@@ -83,9 +83,10 @@ export const siteConfig = {
       </span>
     ),
     badge: "Live on Google Play. iOS beta on TestFlight",
-    title: "Your crypto, with a private balance",
+    title: "Your money.",
+    titleMuted: "Your business.",
     description:
-      "Buy with your card, earn, swap and spend in one app. Keep a public balance for everyday moves and a private balance where your amounts are encrypted on-chain.",
+      "Stealf is the self-custodial crypto app with a private balance built in. Buy, earn, swap and spend on Solana, with what you hold privately encrypted on-chain.",
   },
   howSection: {
     eyebrow: "Dual architecture",

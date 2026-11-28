@@ -22,8 +22,10 @@ export function HeroSection() {
             {hero.badge}
           </p>
           <div className="flex flex-col items-center gap-5">
-            <h1 className="text-4xl md:text-6xl lg:text-7xl font-medium tracking-tighter text-balance text-center text-foreground">
+            <h1 className="text-5xl md:text-7xl lg:text-8xl font-medium tracking-[-0.045em] leading-[0.95] text-center text-foreground">
               {hero.title}
+              <br />
+              <span className="text-foreground/40">{hero.titleMuted}</span>
             </h1>
             <p className="max-w-2xl text-base md:text-lg text-center text-muted-foreground font-medium text-balance leading-relaxed tracking-tight">
               {hero.description}
