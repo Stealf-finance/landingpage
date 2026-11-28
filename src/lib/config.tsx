@@ -1,5 +1,13 @@
-import { BankWalletIllustration } from "@/components/illustrations/bank-wallet-illustration";
-import { StealthWalletIllustration } from "@/components/illustrations/stealth-wallet-illustration";
+import {
+  ArrowLeftRight,
+  ArrowUpRight,
+  CreditCard,
+  Gift,
+  KeyRound,
+  Lock,
+  Smartphone,
+  TrendingUp,
+} from "lucide-react";
 import { cn } from "@/lib/utils";
 import Image from "next/image";
 
@@ -36,20 +44,20 @@ export const GOOGLE_PLAY_URL =
 export const siteConfig = {
   name: "Stealf",
   description:
-    "Stealf is built on two layers: a stablecoin payment account to spend like cash anywhere, and a privacy layer on your wallet that keeps your funds yours.",
-  cta: "Join Waitlist",
+    "Stealf is a crypto app on Solana with two balances: a public one for everyday moves and a private one where your amounts are encrypted on-chain. Buy with your card, earn, swap and spend.",
+  cta: "Download",
   url: process.env.NEXT_PUBLIC_APP_URL || "https://stealf.xyz",
   keywords: [
     "Solana",
-    "neobank",
     "privacy",
+    "private balance",
     "Umbra",
-    "stealth wallet",
-    "encrypted balance",
-    "Turnkey",
-    "Arcium",
+    "crypto wallet",
     "self-custody",
-    "stablecoin",
+    "buy crypto with card",
+    "gift cards",
+    "eSIM",
+    "staking",
   ],
   links: {
     email: "louis@stealf.xyz",
@@ -61,8 +69,10 @@ export const siteConfig = {
   nav: {
     links: [
       { id: 1, name: "Home", href: "#hero" },
-      { id: 2, name: "How it Works", href: "#bento" },
-      { id: 3, name: "FAQ", href: "#faq" },
+      { id: 2, name: "How it works", href: "#how" },
+      { id: 3, name: "Private money", href: "#private" },
+      { id: 4, name: "Features", href: "#features" },
+      { id: 5, name: "FAQ", href: "#faq" },
     ],
   },
   hero: {
@@ -72,28 +82,155 @@ export const siteConfig = {
         <span className="relative inline-flex size-1.5 rounded-full bg-foreground" />
       </span>
     ),
-    badge: "Built on Solana",
-    title: "The privacy layer for everyday finance",
+    badge: "Live on Google Play. iOS beta on TestFlight",
+    title: "Your money.",
+    titleMuted: "Your business.",
     description:
-      "Stealf is built on two layers: a stablecoin payment account to spend like cash anywhere, and a privacy layer on your wallet that keeps your funds yours.",
+      "Stealf is the self-custodial crypto app with a private balance built in. Buy, earn, swap and spend on Solana, with what you hold privately encrypted on-chain.",
+  },
+  howSection: {
+    eyebrow: "Dual architecture",
+    title: "Two balances. One app.",
+    description:
+      "A public layer for everyday moves and a private layer for what you'd rather keep to yourself. Move funds between them in a tap.",
+    layers: [
+      {
+        name: "Public balance",
+        tag: "Everyday layer",
+        image: "/screens/v2/1-accueil.png",
+        description:
+          "A self-custodial Solana wallet: you hold the keys, secured by Turnkey, and Stealf never touches your funds. Receive from anyone, buy by card, swap and send.",
+        points: [
+          "Self-custodial, your keys stay yours",
+          "Buy SOL or USDC with your card",
+          "Swap at the best route with Jupiter",
+          "Send and receive with any Solana wallet",
+        ],
+      },
+      {
+        name: "Private balance",
+        tag: "Privacy layer",
+        image: "/screens/v2/4-wallet-prive.png",
+        description:
+          "Built on Umbra. Once you move funds to private, the amount you hold there is encrypted on-chain.",
+        points: [
+          "Shield USDC or SOL in a tap",
+          "Amounts encrypted on-chain",
+          "Move back to public whenever you want",
+        ],
+      },
+    ],
+  },
+  privateSection: {
+    eyebrow: "Private money",
+    title: "Private money you can actually use",
+    description:
+      "Your private balance is made to be used. Fund it, grow it and spend it without moving back to public first.",
+    items: [
+      {
+        title: "Buy straight into private",
+        description:
+          "Pay by card and your SOL or USDC lands directly in your private balance, through Onramper.",
+        icon: CreditCard,
+      },
+      {
+        title: "Earn privately",
+        description:
+          "Stake from your private balance into liquid staking tokens like jupSOL, INF or hSOL.",
+        icon: TrendingUp,
+      },
+      {
+        title: "Spend privately",
+        description:
+          "Buy gift cards and eSIMs paid from your private balance, provided by Bitrefill.",
+        icon: Gift,
+      },
+      {
+        title: "Send privately",
+        description:
+          "Send from your private balance to any Solana address.",
+        icon: ArrowUpRight,
+      },
+    ],
+    images: ["/screens/v2/3b-earn-prive.png", "/screens/v2/2-gift-cards-cashback.png"],
+  },
+  featuresSection: {
+    eyebrow: "In the app",
+    title: "Everything your money needs",
+    description: "One app to buy, grow and spend your crypto.",
+    items: [
+      {
+        title: "Buy with your card",
+        description:
+          "Get SOL or USDC by card through Onramper, to your public or private balance.",
+        icon: CreditCard,
+      },
+      {
+        title: "Swap",
+        description:
+          "Swap between SOL, USDC, STEALF and more at the best available route, powered by Jupiter.",
+        icon: ArrowLeftRight,
+      },
+      {
+        title: "Send and receive",
+        description:
+          "Move funds with any Solana wallet, from your public or your private balance.",
+        icon: ArrowUpRight,
+      },
+      {
+        title: "Earn",
+        description:
+          "Stake SOL into liquid staking tokens like JitoSOL and earn staking yield.",
+        icon: TrendingUp,
+      },
+      {
+        title: "Gift cards",
+        description:
+          "Major brands in many countries, paid in crypto, with cashback. Provided by Bitrefill.",
+        icon: Gift,
+      },
+      {
+        title: "Travel eSIMs",
+        description:
+          "Mobile data for your trips, by country or by region, paid in crypto.",
+        icon: Smartphone,
+      },
+      {
+        title: "Private balance",
+        description:
+          "Shield funds in a tap. The amount you hold privately is encrypted on-chain with Umbra.",
+        icon: Lock,
+      },
+      {
+        title: "Self-custodial",
+        description:
+          "Your keys are secured by Turnkey in secure hardware. Stealf never holds your funds.",
+        icon: KeyRound,
+      },
+    ],
+  },
+  compareSection: {
+    eyebrow: "Why Stealf",
+    title: "The best of both, in one app",
+    description:
+      "Self-custody like a wallet, discretion like an exchange, and the everyday features of a fintech app.",
+    columns: ["Regular wallet", "Exchange app", "Stealf"],
+    rows: [
+      { label: "You hold your keys", values: ["yes", "no", "yes"] },
+      { label: "Balance not readable on explorers", values: ["no", "yes", "yes"] },
+      { label: "Buy crypto by card", values: ["some", "yes", "yes"] },
+      { label: "Staking yield", values: ["some", "yes", "yes"] },
+      { label: "Gift cards and eSIMs", values: ["no", "some", "yes"] },
+      { label: "Spend from a private balance", values: ["no", "no", "yes"] },
+    ] as { label: string; values: ("yes" | "no" | "some")[] }[],
+  },
+  downloadSection: {
+    title: "Get Stealf",
+    description:
+      "Available now on Google Play. The iOS beta is open on TestFlight while the App Store release is on its way.",
   },
   companyShowcase: {
     companyLogos: [
-      {
-        id: 1,
-        name: "Arcium",
-        role: "encrypted compute (MPC)",
-        href: "https://www.arcium.com",
-        logo: (
-          <Image
-            src="/icons-protocols/arcium.svg"
-            alt="Arcium"
-            width={140}
-            height={32}
-            className="h-7 w-auto object-contain brightness-0 invert opacity-85"
-          />
-        ),
-      },
       {
         id: 2,
         name: "Umbra",
@@ -102,7 +239,7 @@ export const siteConfig = {
         logo: (
           <Image
             src="/icons-protocols/umbra.svg"
-            alt="Arcium"
+            alt="Umbra"
             width={160}
             height={40}
             className="h-7 w-auto object-contain brightness-0 invert opacity-85"
@@ -139,26 +276,36 @@ export const siteConfig = {
           />
         ),
       },
-    ],
-  },
-  bentoSection: {
-    title: "No on-chain link between them.",
-    description:
-      "Spend without revealing your wallet. Trade without revealing your identity.",
-    items: [
       {
-        id: 1,
-        content: <BankWalletIllustration />,
-        title: "Stablecoin account",
-        description:
-          "Your money for everyday life. Tap your card at the counter or send a transfer, on a compliant account wired to the real banking system. Secured by Turnkey.",
+        id: 5,
+        name: "Onramper",
+        role: "card payments",
+        href: "https://onramper.com",
+        logo: (
+          <span className="flex items-center gap-2 opacity-85">
+            <Image
+              src="/icons-protocols/onramper-mark.svg"
+              alt=""
+              width={48}
+              height={27}
+              className="h-5 w-auto"
+            />
+            <span className="text-xl font-bold tracking-tight text-white">
+              onramper
+            </span>
+          </span>
+        ),
       },
       {
-        id: 2,
-        content: <StealthWalletIllustration />,
-        title: "Your private wallet",
-        description:
-          "Yours, and only yours. Create it or import it; either way you hold the keys, and your transfers stay private. Powered by Umbra.",
+        id: 6,
+        name: "Bitrefill",
+        role: "gift cards & eSIMs",
+        href: "https://www.bitrefill.com",
+        logo: (
+          <span className="text-2xl font-bold tracking-tight text-white opacity-85">
+            bitrefill
+          </span>
+        ),
       },
     ],
   },
@@ -169,38 +316,44 @@ export const siteConfig = {
     faQitems: [
       {
         id: 1,
-        question: "Who is Stealf for?",
+        question: "What is Stealf?",
         answer:
-          "Crypto-native users whose financial life already lives onchain: traders, freelancers paid in USDC, founders. They want to run their money from their phone and stay private by default, without giving up the cards and bank transfers they still rely on every day.",
+          "A crypto app on Solana with two balances. Your public balance works like any wallet. Your private balance is built on Umbra, so the amount you hold there is encrypted on-chain. From the app you can buy crypto by card, swap, stake and buy gift cards or eSIMs.",
       },
       {
         id: 2,
-        question: "Does Stealf require identity verification?",
+        question: "How does the private balance work?",
         answer:
-          "Only for the banking side: cards, virtual account, bank transfers. The private wallet stays permissionless, and you can use it without ever passing KYC. We apply KYC where the law demands it, not across the whole product.",
+          "When you move funds to private, they go into Umbra's shielded pool on Solana and your balance there is encrypted. Explorers can see that a deposit or a withdrawal happened, but not what your private balance holds or what you do with it inside the pool.",
       },
       {
         id: 3,
-        question: "What is your current stage?",
+        question: "Is Stealf self-custodial?",
         answer:
-          "Stealf is in private beta with private transfers and the dual-layer architecture already live. We're currently raising our first round.",
+          "Yes. Your wallet keys are secured by Turnkey inside secure hardware, and Stealf never holds your funds. You can export your keys at any time.",
       },
       {
         id: 4,
-        question: "How can I contact the founders?",
-        answer: "Reach us on Telegram: @CECOR2B",
+        question: "Do I need to verify my identity?",
+        answer:
+          "Not to use the app. If you buy crypto by card, the payment provider may ask you to verify your identity, as the law requires.",
       },
       {
         id: 5,
-        question: "Is Stealf only available on Solana?",
+        question: "Where can I download it?",
         answer:
-          "Yes. Arcium brings protocol-level confidentiality to Solana without giving up the liquidity and DeFi depth that make the chain worth using. Zcash and Monero solved privacy years ago, but neither has that ecosystem around it, so you'd be trading one problem for another.",
+          "Stealf is live on Google Play. On iPhone, join the beta on TestFlight; the App Store release is on its way.",
       },
       {
         id: 6,
-        question: "Can I export my private keys?",
+        question: "What is $STEALF?",
         answer:
-          "Yes. Stealf is self-custodial. Turnkey holds your stablecoin account key inside a Trusted Execution Environment, so it's never exposed. Your private wallet key never leaves your device.",
+          "The Stealf token, on Solana. Supply, allocation and lockups are on the Tokenomics page.",
+      },
+      {
+        id: 7,
+        question: "How can I contact the founders?",
+        answer: "Reach us on Telegram: @CECOR2B",
       },
     ],
   },
