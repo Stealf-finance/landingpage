@@ -9,10 +9,10 @@ export function CompanyShowcase() {
       className="flex flex-col items-center justify-center gap-10 pt-20 md:pt-28 w-full relative px-6"
     >
       <p className="text-muted-foreground font-medium">
-        Built on best-in-class infrastructure
+        Built with
       </p>
       <LinkGrid
-        className="grid-cols-2 md:grid-cols-4"
+        className="grid-cols-2 md:grid-cols-3"
         items={companyShowcase.companyLogos.map((logo) => ({
           id: logo.id,
           href: logo.href,
